@@ -1,9 +1,17 @@
 <div align="center">
+
   <img
     width="100%"
-    src="assets/toji-banner.gif"
-    alt="Toji Fushiguro"
+    src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:020617,35:061B38,70:0B2545,100:020617&text=WOODS&fontSize=65&fontColor=FFFFFF&fontAlignY=45&desc=SOFTWARE%20DEVELOPER&descSize=13&descColor=00E5FF&descAlignY=68&animation=twinkling&section=header"
+    alt="WOODS Banner"
   />
+
+  <img
+    width="105"
+    src="https://api.dicebear.com/9.x/adventurer/svg?seed=Woods"
+    alt="Woods Cartoon Avatar"
+  />
+
 </div>
 
 ### Aspiring Software Developer
