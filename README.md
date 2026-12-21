@@ -1,8 +1,8 @@
 <div align="center">
   <img
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,40:0F172A,75:1E3A8A,100:2563EB&text=WOODS&fontSize=75&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20DEVELOPMENT%20%7C%20TECHNOLOGY%20%7C%20INNOVATION&descSize=14&descAlignY=62&animation=twinkling&section=header"
-    alt="WOODS Animated Banner"
+    src="https://giffiles.alphacoders.com/221/221866.gif"
+    alt="Toji Fushiguro Animated Banner"
   />
 </div>
 
