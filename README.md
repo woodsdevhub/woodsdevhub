@@ -1,8 +1,8 @@
 <div align="center">
   <img
     width="100%"
-    src="https://giffiles.alphacoders.com/221/221866.gif"
-    alt="Toji Fushiguro Animated Banner"
+    src="assets/toji-banner.gif"
+    alt="Toji Fushiguro"
   />
 </div>
 
