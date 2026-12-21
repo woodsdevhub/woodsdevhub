@@ -78,8 +78,10 @@ A task management application designed to organize daily activities.
 
 <div align="center">
 
-### Always Learning. Always Building. Always Improving.
+### 💭 Dev Quote
 
-**Thanks for visiting my profile!**
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
+</p>
 
 </div>
