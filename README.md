@@ -57,15 +57,6 @@ A modern digital clock featuring a real-time display
 
 [View Repository](https://github.com/woodsdevhub/digital-clock)
 
-### To-Do List 
-
-A task management application designed to organize daily activities.
-
-**Technologies:** HTML, CSS, JavaScript.
-
-[View Repository](https://github.com/woodsdevhub/to-do-list-app)
-
----
 
 ## 🎯 My Goals
 
