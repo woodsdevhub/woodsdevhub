@@ -55,7 +55,14 @@ A modern digital clock built with HTML, CSS and JavaScript, featuring a real-tim
 
 **Technologies:** HTML, CSS, JavaScript.
 
-[View Repository](https://github.com/woodsdevhub/digital-clock)
+<p align="left">
+  <a href="https://woodsdevhub.github.io/digital-clock/">
+    <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://github.com/woodsdevhub/digital-clock">
+    <img src="https://img.shields.io/badge/SOURCE_CODE-View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 
 ## 🎯 My Goals
