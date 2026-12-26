@@ -64,13 +64,44 @@ A modern digital clock built with HTML, CSS and JavaScript, featuring a real-tim
   </a>
 </p>
 
+---
 
-## 🎯 My Goals
+<h2 align="center">🎯 My Goals</h2>
 
-- Improve my programming and problem-solving skills.
-- Build practical and meaningful applications.
-- Explore software engineering and data management.
-- Develop a strong portfolio through consistent projects.
+<table align="center" width="100%">
+  <tr>
+    <td bgcolor="#161B22" align="center" style="padding: 20px;">
+
+      <p>
+        Focused on continuous growth, technical excellence,
+        and building meaningful digital solutions.
+      </p>
+
+      <br>
+
+      <p> <b>Master Programming</b></p>
+      <p>Improve my coding and problem-solving skills.</p>
+
+      <br>
+
+      <p> <b>Build Meaningful Projects</b></p>
+      <p>Create practical applications that solve real problems.</p>
+
+      <br>
+
+      <p> <b>Explore New Technologies</b></p>
+      <p>Deepen my knowledge of software engineering and data management.</p>
+
+      <br>
+
+      <p> <b>Grow Professionally</b></p>
+      <p>Build a strong portfolio and develop as a software developer.</p>
+
+    </td>
+  </tr>
+</table>
+
+---
 
 ---
 
