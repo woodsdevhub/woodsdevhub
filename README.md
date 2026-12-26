@@ -87,7 +87,19 @@ I'm open to collaboration, software development projects, and opportunities to l
 ### 💭 Dev Quote
 
 <p align="center">
+  <i>Great developers never stop learning, building, and improving.</i>
+</p>
+
+<p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
 </p>
 
 </div>
+
+## 📊 GitHub Statistics
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=woodsdevhub&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=woodsdevhub&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
+
