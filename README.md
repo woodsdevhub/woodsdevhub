@@ -49,7 +49,7 @@ I'm continuously expanding my technical knowledge, exploring new technologies, a
 
 ## 🚀 Featured Projects
 
-### Digital Clock
+### TIMEZONE - Digital Clock
 
 A modern digital clock built with HTML, CSS and JavaScript, featuring a real-time clock display.
 
