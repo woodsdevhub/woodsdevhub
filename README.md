@@ -14,9 +14,9 @@ Building ideas into digital experiences.
 
 ## 👨‍💻 About Me
 
-Hi, I'm Woods an aspiring software developer passionate about technology, software engineering, and building useful digital solutions.
+Hi, I'm Woods, an aspiring Software Developer passionate about technology, software engineering, and building innovative digital solutions.
 
-I'm continuously learning, experimenting with new technologies and developing projects to strengthen my technical skills.
+I'm continuously expanding my technical knowledge, exploring new technologies, and developing practical projects to strengthen my programming and problem-solving skills.
 
 - 💻 Interested in Software Development and Data Management.
 - 🌱 Currently learning Python, Flutter and Dart.
