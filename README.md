@@ -51,7 +51,7 @@ I'm continuously learning, experimenting with new technologies and developing pr
 
 ### Digital Clock
 
-A modern digital clock featuring a real-time display 
+A modern digital clock built with HTML, CSS and JavaScript, featuring a real-time clock display.
 
 **Technologies:** HTML, CSS, JavaScript.
 
