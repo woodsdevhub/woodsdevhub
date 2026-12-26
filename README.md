@@ -74,6 +74,14 @@ A modern digital clock built with HTML, CSS and JavaScript, featuring a real-tim
 
 ---
 
+## 📬 Contact & Collaboration
+
+I'm open to collaboration, software development projects, and opportunities to learn and grow.
+
+📧 **Email:** [woods.tech509@gmail.com](mailto:woods.tech509@gmail.com)
+
+💻 **GitHub:** [@woodsdevhub](https://github.com/woodsdevhub)
+
 <div align="center">
 
 ### 💭 Dev Quote
